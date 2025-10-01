@@ -5,7 +5,7 @@ import 'package:jidlopodnos/shared/models/user_model.dart';
 import 'package:jidlopodnos/features/restaurants/presentation/pages/restaurants.dart';
 import 'package:jidlopodnos/shared/providers/addresses_provider.dart';
 import 'package:jidlopodnos/shared/services/auth_service.dart';
-import '../../lib/shared/providers/cart_provider_old.dart';
+import 'package:jidlopodnos/shared/providers/cart_provider_old.dart';
 import 'package:jidlopodnos/shared/providers/order_provider.dart';
 import 'package:provider/provider.dart';
 import 'package:mockito/mockito.dart';

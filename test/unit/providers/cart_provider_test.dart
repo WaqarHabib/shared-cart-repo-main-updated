@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:jidlopodnos/features/restaurants/data/models/ingredient_item_model.dart';
-import '../../../lib/shared/providers/cart_provider_old.dart';
+import 'package:jidlopodnos/shared/providers/cart_provider_old.dart';
 
 void main() {
   group('CartProvider', () {
